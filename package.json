@@ -1,0 +1,15 @@
+{
+  "name": "taller-typescript",
+  "version": "1.0.0",
+  "description": "Sistema de Gesti\u00f3n de Veh\u00edculos Inteligentes (Taller TypeScript)",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/main.js",
+    "dev": "npx tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.5.0"
+  }
+}
